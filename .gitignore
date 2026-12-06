@@ -8,3 +8,7 @@ __pycache__/
 data/
 alembic.ini
 migrations/versions/*.py
+
+__pycache__/
+.mypy_cache/
+*.egg-info/
