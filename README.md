@@ -27,7 +27,7 @@ docker compose up --build   # Postgres 16 + app on :8000
 
 ## Live deployment
 
-The service runs on the author's desktop behind a Cloudflare quick tunnel. The current public endpoint is `https://sox-office-longitude-vision.trycloudflare.com`.
+The service runs on the author's desktop behind a Cloudflare quick tunnel. The current public endpoint is `https://wilson-postcard-respond-hats.trycloudflare.com`.
 
 - `GET /health` returns `{"status":"ok","version":"1.0.0"}`
 - `GET /metrics` returns Prometheus text format
@@ -38,7 +38,7 @@ The tunnel URL is ephemeral and changes whenever the `cloudflared` process resta
 ## Load test
 
 ```bash
-python loadtest/load_test.py --base-url https://sox-office-longitude-vision.trycloudflare.com \
+python loadtest/load_test.py --base-url https://wilson-postcard-respond-hats.trycloudflare.com \
   --requests 300 --concurrency 15
 ```
 
